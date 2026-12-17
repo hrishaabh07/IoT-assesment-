@@ -1,0 +1,9 @@
+dataset,activity,x,y,z
+UCI (waist),walking,1.0,-0.18,-0.06
+UCI (waist),upstairs,0.95,-0.27,-0.15
+UCI (waist),sitting,0.96,0.13,0.15
+UCI (waist),laying,0.07,0.64,0.54
+ours (pocket),walking,0.18,-0.29,0.22
+ours (pocket),upstairs,0.98,-0.14,0.23
+ours (pocket),sitting,0.08,0.11,0.98
+ours (pocket),laying,0.38,0.29,0.76

@@ -1,0 +1,19 @@
+study,features,model,test_on,accuracy,macro_F1
+S0 public to public,raw axes,LogReg,UCI test people,0.9002506265664161,0.8946608366519524
+S0 public to public,raw axes,ExtraTrees,UCI test people,0.8781954887218045,0.8735648531748086
+S0 public to public,raw axes,GradBoost,UCI test people,0.8802005012531329,0.8758528840862845
+S0 public to public,magnitude only,LogReg,UCI test people,0.8275689223057644,0.8248304329876641
+S0 public to public,magnitude only,ExtraTrees,UCI test people,0.8205513784461153,0.8180779854996493
+S0 public to public,magnitude only,GradBoost,UCI test people,0.819047619047619,0.8170367095720314
+S0 public to public,motion only,LogReg,UCI test people,0.7984962406015037,0.8018530503408755
+S0 public to public,motion only,ExtraTrees,UCI test people,0.8902255639097745,0.8907638207836788
+S0 public to public,motion only,GradBoost,UCI test people,0.8822055137844611,0.883411799946648
+S1 public to ours,raw axes,LogReg,our recordings,0.3377777777777778,0.2899577758308195
+S1 public to ours,raw axes,ExtraTrees,our recordings,0.1831111111111111,0.14893012236508718
+S1 public to ours,raw axes,GradBoost,our recordings,0.14666666666666667,0.13801641276758048
+S1 public to ours,magnitude only,LogReg,our recordings,0.5493333333333333,0.504278860569715
+S1 public to ours,magnitude only,ExtraTrees,our recordings,0.536,0.5220401432100653
+S1 public to ours,magnitude only,GradBoost,our recordings,0.49244444444444446,0.4906776416000577
+S1 public to ours,motion only,LogReg,our recordings,0.5751111111111111,0.5157277110351857
+S1 public to ours,motion only,ExtraTrees,our recordings,0.5928888888888889,0.5425058586419975
+S1 public to ours,motion only,GradBoost,our recordings,0.5911111111111111,0.5439466870844265

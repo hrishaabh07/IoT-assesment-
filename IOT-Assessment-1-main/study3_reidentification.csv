@@ -1,0 +1,9 @@
+activity,features,accuracy,chance
+walking,raw axes,0.404,0.333
+walking,motion only,0.475,0.333
+upstairs,raw axes,0.515,0.333
+upstairs,motion only,0.525,0.333
+sitting,raw axes,0.929,0.333
+sitting,motion only,0.452,0.333
+laying,raw axes,1.0,0.333
+laying,motion only,0.798,0.333
